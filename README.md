@@ -10,7 +10,7 @@ The portfolio serves as a practical exercise in building a website from scratch,
 
 ## Preview
 
-![Portfolio Preview](screenshots/portfolio-preview.png)
+![Portfolio Preview](ss/portfolio-preview.png)
 
 ## Tech Stack
 
